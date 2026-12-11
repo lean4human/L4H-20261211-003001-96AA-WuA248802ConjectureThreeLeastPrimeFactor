@@ -1,0 +1,93 @@
+{
+  "clauses": [
+    {
+      "excerpt": "for every nonnegative integer $n$",
+      "id": "natural-parameter",
+      "lean_fragment": "∀ n : ℕ",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "with $n\\not\\equiv 0\\pmod{5}$",
+      "id": "mod-five-hypothesis",
+      "lean_fragment": "n % 5 ≠ 0 →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "For each nonnegative integer $k$, let $a(k)$ denote the least prime factor of $2^{2^k+2}+3$.",
+      "id": "sequence-definition",
+      "lean_fragment": "Nat.minFac (2 ^ (2 ^ (84 * n + 22) + 2) + 3)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "$a(84n+22)=523$",
+      "id": "exact-least-factor",
+      "lean_fragment": "Nat.minFac (2 ^ (2 ^ (84 * n + 22) + 2) + 3) = 523",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-d16079a6b60433ddf303e9c0e2c7994668130a40",
+  "reading": {
+    "en": {
+      "contribution": "The Lean statement expresses the arithmetic progression, the restriction on the parameter and the claimed factor of five hundred twenty-three as one universally quantified implication.",
+      "credit": "Chai Wah Wu stated Conjecture Three in his October 2019 comments on OEIS entry A248802. Arkadiusz Wesolowski submitted the underlying sequence in October 2014.",
+      "motivation": "The conjecture identifies an exact least prime factor among the sequence terms whose indices are eighty-four times a nonnegative integer plus twenty-two. It covers the four nonzero residue classes of the parameter modulo five.",
+      "statement": "Chai Wah Wu conjectured that $a(84n+22)=523$ for every nonnegative integer $n$ with $n\\not\\equiv 0\\pmod{5}$.",
+      "title": "Wu’s OEIS A248802 Conjecture 3 on the least prime factor"
+    },
+    "zh": {
+      "contribution": "Lean 陈述将下标的等差关系、参数除以五余数非零的条件，以及最小素因子等于五百二十三的结论写成一个全称蕴含式。",
+      "credit": "Chai Wah Wu 于二零一九年十月在 OEIS 条目 A248802 的评论中提出第三猜想。Arkadiusz Wesolowski 于二零一四年十月提交了该数列。",
+      "motivation": "这个猜想研究下标为某个非负整数的八十四倍加二十二的数列项，并为该整数模五余数非零的四类情形指定同一个最小素因子。",
+      "statement": "Chai Wah Wu 猜想，对每个满足 $n\\not\\equiv 0\\pmod{5}$ 的非负整数 $n$，都有 $a(84n+22)=523$。",
+      "title": "Chai Wah Wu 关于 OEIS A248802 最小素因子的第三猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261211-003001-96AA-WuA248802ConjectureThreeLeastPrimeFactor",
+  "review_scope": {
+    "boundary_cases": "零属于全称量词的取值范围，其余数为零而被前件排除。原条目给出下标二十二的数列值为六十七，说明这项排除有实质作用。",
+    "correspondence": {
+      "conclusion": "每个满足条件的参数乘以八十四再加二十二得到下标，该项的最小素因子等于五百二十三。",
+      "correspondence": "Lean 以内联方式展开数列项，并直接断言其最小素因子等式。量词、前件和等式按原猜想的方向排列。",
+      "definitions": "条目名称以双层幂定义数列。外层指数等于二的下标次幂再加二，外层幂加三后取最小素因子。",
+      "hypotheses": "原文允许任意非负整数参数，并要求参数除以五余数非零。Lean 把同一条件写在蕴含式的前件。",
+      "reviewer": "site-review-UMRacHLakMSFejgnLP-JDkByJzWuFreiuBlxWhmOON0",
+      "scope": "冻结目标承载独立编号的第三猜想。第六猜想在另一条下标进程上提问，且排除第三猜想覆盖的下标。",
+      "source_statement": "OEIS A248802 第三猜想在 Chai Wah Wu 于二零一九年十月二十一日发表的评论中独立编号，冻结原稿保留了整条断言。"
+    },
+    "dependencies": "冻结目标仅导入 Mathlib，自然数的幂、取余和最小素因子即足以陈述命题。双层幂加三始终大于一，适用通常的最小素因子定义。",
+    "domains": "参数和数列下标都在自然数中取值。线性下标对任一允许的参数给出自然数，内外层幂及最小素因子也用自然数定义。",
+    "nonvacuity": "参数一满足前件，下标为一百零六。模五余数为一、二、三、四的每一类都含有无限多个允许的自然数参数。",
+    "preparer": "site-publication-d16079a6b60433ddf303e9c0e2c7994668130a40",
+    "reviewer": "site-review-UMRacHLakMSFejgnLP-JDkByJzWuFreiuBlxWhmOON0",
+    "source_sha256": "f5e800a61b7a64832e5d7813ca726e60faed40cea53193b082a05a28f8a981bb",
+    "target_digest": "2a32dd0500f0f28529bab2c3da817573c8c7fca3fa9b3f0a2397242e2198b335"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Chai Wah Wu"
+    ],
+    "locator": "OEIS entry A248802, Conjecture 3 in the Comments contribution dated October 21, 2019.",
+    "path": "README.md",
+    "prior_credit": "Chai Wah Wu proposed Conjecture 3. The OEIS entry credits Arkadiusz Wesolowski with submitting the underlying sequence in 2014.",
+    "revision": "d16079a6b60433ddf303e9c0e2c7994668130a40",
+    "sha256": "f5e800a61b7a64832e5d7813ca726e60faed40cea53193b082a05a28f8a981bb"
+  },
+  "source_digest": "f5e800a61b7a64832e5d7813ca726e60faed40cea53193b082a05a28f8a981bb",
+  "sources": {
+    "README.md": {
+      "sha256": "f5e800a61b7a64832e5d7813ca726e60faed40cea53193b082a05a28f8a981bb"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, n % 5 ≠ 0 →\n    Nat.minFac (2 ^ (2 ^ (84 * n + 22) + 2) + 3) = 523\n",
+    "state": "preparing",
+    "target_digest": "2a32dd0500f0f28529bab2c3da817573c8c7fca3fa9b3f0a2397242e2198b335"
+  },
+  "target_id": "proposition"
+}
