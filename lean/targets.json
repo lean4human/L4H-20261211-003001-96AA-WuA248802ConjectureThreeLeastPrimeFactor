@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-003001-96AA-WuA248802ConjectureThreeLeastPrimeFactor",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Chai Wah Wu conjectured that $a(84n+22)=523$ for every nonnegative integer $n$ with $n\\not\\equiv 0\\pmod{5}$.",
+          "title": "Wu’s OEIS A248802 Conjecture 3 on the least prime factor",
+          "value": "The conjecture specifies the exact least prime factor along four residue classes of a parameter in an arithmetic progression of sequence indices."
+        },
+        "zh": {
+          "statement": "Chai Wah Wu 猜想，对每个满足 $n\\not\\equiv 0\\pmod{5}$ 的非负整数 $n$，都有 $a(84n+22)=523$。",
+          "title": "Chai Wah Wu 关于 OEIS A248802 最小素因子的第三猜想",
+          "value": "这项猜想确定了序列下标沿一条等差数列变化时，参数落在四个同余类中的最小素因子。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Chai Wah Wu"
+        ],
+        "locator": "OEIS entry A248802, Conjecture 3 in the Comments contribution dated October 21, 2019.",
+        "path": "README.md",
+        "prior_credit": "Chai Wah Wu proposed Conjecture 3. The OEIS entry credits Arkadiusz Wesolowski with submitting the underlying sequence in 2014.",
+        "revision": "d16079a6b60433ddf303e9c0e2c7994668130a40",
+        "sha256": "f5e800a61b7a64832e5d7813ca726e60faed40cea53193b082a05a28f8a981bb"
+      },
+      "state": "preparing",
+      "target_digest": "2a32dd0500f0f28529bab2c3da817573c8c7fca3fa9b3f0a2397242e2198b335"
+    }
+  }
 }
