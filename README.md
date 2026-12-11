@@ -1,3 +1,19 @@
+# Wu’s OEIS A248802 Conjecture 3 on the least prime factor
+
+## Original statement
+
+Chai Wah Wu conjectured that $a(84n+22)=523$ for every nonnegative integer $n$ with $n\not\equiv 0\pmod{5}$.
+
+## Source or original work
+
+Chai Wah Wu, OEIS entry A248802, Conjecture 3 in the Comments contribution dated October 21, 2019.
+
+## Definitions and assumptions
+
+For each nonnegative integer $k$, let $a(k)$ denote the least prime factor of $2^{2^k+2}+3$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
