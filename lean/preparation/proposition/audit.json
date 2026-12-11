@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "零在自然数域内，但其余数为零。原条目在对应下标二十二处记录的值为六十七。",
+      "clause": "natural-parameter",
+      "conclusion": "对每个满足前件的参数均要求对应数列项的精确最小素因子等式。",
+      "definitions": "量词绑定的是生成下标的参数。给定参数以后，数列下标由八十四倍参数加二十二唯一确定。",
+      "dependencies": "自然数类型恰好涵盖原文的全部非负整数。线性下标也在同一自然数类型内计算。",
+      "hypotheses": "量词覆盖零和所有正整数。模五的限制在量词内部作为蕴含式的前件施加。",
+      "nonvacuity": "参数一是最小的允许参数，它将全称断言实例化为下标一百零六处的等式。",
+      "quantifiers": "原文说参数大于或等于零，冻结目标对所有自然数参数取全称量词。",
+      "scope_and_credit": "第三猜想的全称量词见 Chai Wah Wu 二零一九年十月二十一日的独立编号条文。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "参数零与五均被排除，参数一和四均被纳入。限制针对参数而非变换后的数列下标。",
+      "clause": "mod-five-hypothesis",
+      "conclusion": "五的倍数不产生等式义务。余数为一、二、三、四的参数都要求同一个等式。",
+      "definitions": "自然数除以五的余数在零至四之间，因此余数非零与不模五同余于零完全等价。",
+      "dependencies": "自然数的取余运算精确表达该限制，零余数的判断无需引用其它猜想。",
+      "hypotheses": "冻结目标以前件保留参数余数非零的限制，给定前件后启动相应的最小素因子证明义务。",
+      "nonvacuity": "一至四分别代表允许的四个同余类，并且各类在自然数中都有无限多个成员。",
+      "quantifiers": "同余限制只检查全称量词绑定的参数，每个自然数参数按其除以五的余数判定。",
+      "scope_and_credit": "余数非零的原始限制出自 Wu 的第三猜想。第六猜想另用第三猜想的覆盖集作为排除条件。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "内层幂为正，外层幂加三大于一。因此所取最小素因子有通常的数论意义。",
+      "clause": "sequence-definition",
+      "conclusion": "Lean 的最小素因子函数接收整个双层幂加三的自然数，所得结果就是原文数列的该项。",
+      "definitions": "内层幂以数列下标为指数，内层幂再加二成为外层指数。外层幂加三所得整数取最小素因子。",
+      "dependencies": "自然数指数和 Nat.minFac 提供全部所需定义，原条目的起始下标为零。",
+      "hypotheses": "数列定义可用于所有自然数下标，猜想只对满足模五条件的参数调用等式。",
+      "nonvacuity": "最小允许参数给出下标一百零六。该下标和其余允许参数生成的下标均可代入定义。",
+      "quantifiers": "原文数列从零起定义，定义适用于任意非负的数列下标，冻结目标将它实例化在计算出的下标处。",
+      "scope_and_credit": "数列定义来自 A248802 的条目名称，原条目把数列提交归于 Arkadiusz Wesolowski。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "原条目记录下标二十二的值为六十七。该下标由被前件排除的参数零生成。",
+      "clause": "exact-least-factor",
+      "conclusion": "冻结命题断言最小素因子等于五百二十三，完整保留最小性、数值以及原断言的方向。",
+      "definitions": "先将参数乘八十四再加二十二，继而把该下标代入双层幂定义并取最小素因子。",
+      "dependencies": "结论借助自然数的最小素因子函数直接陈述，正式语义由冻结目标和 Mathlib 的定义确定。",
+      "hypotheses": "等式位于蕴含式的后件，恰在非负参数除以五余数非零时构成所求结论。",
+      "nonvacuity": "参数一给出下标一百零六且满足前件，因此等式在至少一个具体下标处产生证明义务。",
+      "quantifiers": "精确等式对每个通过模五条件的自然数参数都成立，是冻结命题要求证明的内容。",
+      "scope_and_credit": "Chai Wah Wu 在第三猜想指定五百二十三。第六猜想在其适用下标上指定另一个值。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7dab845daf7a9235c133748469292b17e4353d3f7ac7e938ab4125ad79fc59e3",
+  "repository": "lean4human/L4H-20261211-003001-96AA-WuA248802ConjectureThreeLeastPrimeFactor",
+  "reviewer_operation": "site-review-UMRacHLakMSFejgnLP-JDkByJzWuFreiuBlxWhmOON0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "OEIS A248802 第三猜想在独立编号的一句中写明非负整数全称范围、参数除以五余数非零、下标取八十四倍参数加二十二，以及精确数列值五百二十三。条目名称给出完整的双层幂与最小素因子定义。冻结原稿保留这些条件和结论，Lean 在同一全称蕴含中逐项实现，并按原断言的肯定方向固定目标。作者身份和日期可由评论块首行核对。",
+  "source_digest": "f5e800a61b7a64832e5d7813ca726e60faed40cea53193b082a05a28f8a981bb",
+  "target_id": "proposition"
+}
